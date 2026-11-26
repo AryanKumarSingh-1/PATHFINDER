@@ -1,0 +1,32 @@
+{
+  "datasetId" : "srm-neerukonda-osm-20261111-visual-context",
+  "source" : "OpenStreetMap API map endpoint (four adjoining tiles merged by OSM element ID)",
+  "sourceUrl" : "https://api.openstreetmap.org/api/0.6/map",
+  "tileSourceUrls" : [ "https://api.openstreetmap.org/api/0.6/map?bbox=80.44316,16.40203,80.50600,16.46350", "https://api.openstreetmap.org/api/0.6/map?bbox=80.50600,16.40203,80.56884,16.46350", "https://api.openstreetmap.org/api/0.6/map?bbox=80.44316,16.46350,80.50600,16.52497", "https://api.openstreetmap.org/api/0.6/map?bbox=80.50600,16.46350,80.56884,16.52497" ],
+  "retrievalMethod" : "Four adjoining map requests cover the recorded context bounds. Duplicate nodes, ways and relations on shared tile boundaries are merged by element type and OSM ID. Each tile request stays within the OSM API 50,000-node response limit.",
+  "retrievedAt" : "2026-11-11",
+  "attribution" : "© OpenStreetMap contributors",
+  "license" : "Open Database License (ODbL)",
+  "bounds" : {
+    "west" : 80.44316,
+    "south" : 16.40203,
+    "east" : 80.56884,
+    "north" : 16.52497
+  },
+  "bufferKilometers" : 5.0,
+  "routingDatasetId" : "srm-neerukonda-osm-20261111",
+  "visualContextOnly" : true,
+  "rawNodeCount" : 117086,
+  "rawWayCount" : 24537,
+  "rawRelationCount" : 48,
+  "buildingCount" : 19127,
+  "buildingFallbackHeightCount" : 18949,
+  "roadWayCount" : 3933,
+  "laneMarkedRoadWayCount" : 0,
+  "crossingNodeCount" : 14,
+  "landuseFeatureCount" : 271,
+  "deduplication" : "Context features whose stable OSM IDs occur in the core dataset are omitted.",
+  "buildingHeightPolicy" : "OSM height, then OSM levels × 3.2 m, then deterministic display-only fallback from the stable OSM ID.",
+  "roadVisualPolicy" : "Road width styling uses OSM width or lanes tags when present, then a documented highway-class display hierarchy; it is not a measured width. Lane marking overlays are emitted only for OSM lane_markings=yes ways. Crossing points are emitted only for OSM crossing nodes and retain their marking tags.",
+  "visualDistancePolicy" : "Each visual-context feature includes a display-only distance in kilometres from the bounded study-area centre. It supports atmospheric perspective only and does not alter geometry, routing, or source tags."
+}

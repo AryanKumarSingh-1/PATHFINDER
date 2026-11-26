@@ -1,0 +1,202 @@
+{
+  "type" : "FeatureCollection",
+  "features" : [ {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.5672746, 16.4613315 ]
+    },
+    "properties" : {
+      "id" : "osm-node-5439101637",
+      "osmNodeId" : "5439101637",
+      "crossing" : "yadav_palam",
+      "crossingMarkings" : null,
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 6.538570581175801
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.5672586, 16.4614047 ]
+    },
+    "properties" : {
+      "id" : "osm-node-7882853236",
+      "osmNodeId" : "7882853236",
+      "crossing" : "yadav_palam",
+      "crossingMarkings" : null,
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 6.536569140491965
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.4526429, 16.4644021 ]
+    },
+    "properties" : {
+      "id" : "osm-node-7899668041",
+      "osmNodeId" : "7899668041",
+      "crossing" : "uncontrolled",
+      "crossingMarkings" : "yes",
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 5.6906657683926145
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.4946858, 16.4785709 ]
+    },
+    "properties" : {
+      "id" : "osm-node-12312515722",
+      "osmNodeId" : "12312515722",
+      "crossing" : "unmarked",
+      "crossingMarkings" : "no",
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 2.0649150482787326
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.5001817, 16.4950142 ]
+    },
+    "properties" : {
+      "id" : "osm-node-13184849667",
+      "osmNodeId" : "13184849667",
+      "crossing" : "uncontrolled",
+      "crossingMarkings" : "yes",
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 3.5587175041644583
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.4992152, 16.4957228 ]
+    },
+    "properties" : {
+      "id" : "osm-node-13184849671",
+      "osmNodeId" : "13184849671",
+      "crossing" : "uncontrolled",
+      "crossingMarkings" : "yes",
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 3.6553223960979033
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.5482784, 16.4046672 ]
+    },
+    "properties" : {
+      "id" : "osm-node-13608649060",
+      "osmNodeId" : "13608649060",
+      "crossing" : "uncontrolled",
+      "crossingMarkings" : "yes",
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 7.945348798154404
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.4991615, 16.4957228 ]
+    },
+    "properties" : {
+      "id" : "osm-node-13621151899",
+      "osmNodeId" : "13621151899",
+      "crossing" : "uncontrolled",
+      "crossingMarkings" : "yes",
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 3.6564599445558623
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.4998865, 16.4941273 ]
+    },
+    "properties" : {
+      "id" : "osm-node-13621151916",
+      "osmNodeId" : "13621151916",
+      "crossing" : null,
+      "crossingMarkings" : null,
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 3.467431107410416
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.4984587, 16.4941753 ]
+    },
+    "properties" : {
+      "id" : "osm-node-13621151918",
+      "osmNodeId" : "13621151918",
+      "crossing" : null,
+      "crossingMarkings" : null,
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 3.5044433993232667
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.4983303, 16.4944319 ]
+    },
+    "properties" : {
+      "id" : "osm-node-13621151919",
+      "osmNodeId" : "13621151919",
+      "crossing" : null,
+      "crossingMarkings" : null,
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 3.535362624458735
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.4983136, 16.4950532 ]
+    },
+    "properties" : {
+      "id" : "osm-node-13621151923",
+      "osmNodeId" : "13621151923",
+      "crossing" : "uncontrolled",
+      "crossingMarkings" : "yes",
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 3.603014145806538
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.497058, 16.4927067 ]
+    },
+    "properties" : {
+      "id" : "osm-node-13622241343",
+      "osmNodeId" : "13622241343",
+      "crossing" : null,
+      "crossingMarkings" : null,
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 3.3847121615760662
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 80.4962684, 16.4919292 ]
+    },
+    "properties" : {
+      "id" : "osm-node-13622241443",
+      "osmNodeId" : "13622241443",
+      "crossing" : null,
+      "crossingMarkings" : null,
+      "visualContextOnly" : true,
+      "visualDistanceKm" : 3.3271385738811845
+    }
+  } ],
+  "datasetId" : "srm-neerukonda-osm-20261111-visual-context",
+  "graphVersion" : 1
+}

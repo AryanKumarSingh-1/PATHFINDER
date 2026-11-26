@@ -1,0 +1,234 @@
+[ {
+  "id" : "osm-way-692238225",
+  "name" : "SRM University - AP",
+  "category" : "university",
+  "lat" : 16.4629595,
+  "lon" : 80.50615091666667,
+  "tags" : {
+    "wikipedia" : "en:SRM University, Andhra Pradesh",
+    "amenity" : "university",
+    "wikidata" : "Q51077300",
+    "name" : "SRM University - AP",
+    "education" : "university",
+    "website" : "https://srmap.edu.in/"
+  }
+}, {
+  "id" : "osm-way-1472341017",
+  "name" : "Kaveri",
+  "category" : "hostel",
+  "lat" : 16.4665157,
+  "lon" : 80.50742142857143,
+  "tags" : {
+    "tourism" : "hostel",
+    "name" : "Kaveri",
+    "building" : "hostel",
+    "building:levels" : "0"
+  }
+}, {
+  "id" : "osm-way-1472341018",
+  "name" : "Godavari",
+  "category" : "hostel",
+  "lat" : 16.466157966666668,
+  "lon" : 80.50742261666666,
+  "tags" : {
+    "building" : "hostel",
+    "tourism" : "hostel",
+    "name" : "Godavari"
+  }
+}, {
+  "id" : "osm-way-1472341019",
+  "name" : "Krishna",
+  "category" : "hostel",
+  "lat" : 16.465843266666667,
+  "lon" : 80.50742881666667,
+  "tags" : {
+    "building" : "hostel",
+    "tourism" : "hostel",
+    "name" : "Krishna"
+  }
+}, {
+  "id" : "osm-way-1472341020",
+  "name" : "Yamuna",
+  "category" : "hostel",
+  "lat" : 16.466503066666665,
+  "lon" : 80.50811346666667,
+  "tags" : {
+    "building" : "hostel",
+    "tourism" : "hostel",
+    "name" : "Yamuna"
+  }
+}, {
+  "id" : "osm-way-1472341021",
+  "name" : "Narmada",
+  "category" : "hostel",
+  "lat" : 16.466180216666668,
+  "lon" : 80.50828108333333,
+  "tags" : {
+    "building" : "hostel",
+    "tourism" : "hostel",
+    "name" : "Narmada"
+  }
+}, {
+  "id" : "osm-way-1472341024",
+  "name" : "Vedavathi",
+  "category" : "hostel",
+  "lat" : 16.46440651,
+  "lon" : 80.50664375,
+  "tags" : {
+    "building" : "hostel",
+    "tourism" : "hostel",
+    "name" : "Vedavathi"
+  }
+}, {
+  "id" : "osm-way-1472341025",
+  "name" : "Ganga",
+  "category" : "hostel",
+  "lat" : 16.463772583333334,
+  "lon" : 80.50669546666667,
+  "tags" : {
+    "layer" : "1",
+    "name" : "Ganga",
+    "building" : "hostel",
+    "tourism" : "hostel"
+  }
+}, {
+  "id" : "osm-way-1472341031",
+  "name" : "Flag area",
+  "category" : "park",
+  "lat" : 16.460369019999998,
+  "lon" : 80.50641682,
+  "tags" : {
+    "name" : "Flag area",
+    "leisure" : "park"
+  }
+}, {
+  "id" : "osm-way-1472344430",
+  "name" : null,
+  "category" : "pitch",
+  "lat" : 16.465415399999998,
+  "lon" : 80.50748945000001,
+  "tags" : {
+    "sport" : "basketball",
+    "leisure" : "pitch"
+  }
+}, {
+  "id" : "osm-way-1472344431",
+  "name" : null,
+  "category" : "food_court",
+  "lat" : 16.4629619,
+  "lon" : 80.50819249999999,
+  "tags" : {
+    "building" : "yes",
+    "amenity" : "food_court"
+  }
+}, {
+  "id" : "osm-way-1472344432",
+  "name" : null,
+  "category" : "pitch",
+  "lat" : 16.463054425000003,
+  "lon" : 80.50727470000001,
+  "tags" : {
+    "sport" : "tennis",
+    "leisure" : "pitch"
+  }
+}, {
+  "id" : "osm-way-1472344433",
+  "name" : null,
+  "category" : "pitch",
+  "lat" : 16.463047775,
+  "lon" : 80.50775569999999,
+  "tags" : {
+    "sport" : "volleyball",
+    "leisure" : "pitch"
+  }
+}, {
+  "id" : "osm-way-1472344434",
+  "name" : null,
+  "category" : "pitch",
+  "lat" : 16.462196326315794,
+  "lon" : 80.5077615263158,
+  "tags" : {
+    "sport" : "cricket",
+    "leisure" : "pitch"
+  }
+}, {
+  "id" : "osm-way-1472344435",
+  "name" : null,
+  "category" : "track",
+  "lat" : 16.460904919999997,
+  "lon" : 80.50783426999999,
+  "tags" : {
+    "sport" : "running",
+    "area" : "yes",
+    "leisure" : "track"
+  }
+}, {
+  "id" : "osm-way-1472344436",
+  "name" : null,
+  "category" : "pitch",
+  "lat" : 16.460843225,
+  "lon" : 80.5078464,
+  "tags" : {
+    "sport" : "soccer",
+    "leisure" : "pitch"
+  }
+}, {
+  "id" : "osm-way-1472466587",
+  "name" : "Tree Court Area",
+  "category" : "outdoor_seating",
+  "lat" : 16.465426525,
+  "lon" : 80.507777025,
+  "tags" : {
+    "name" : "Tree Court Area",
+    "leisure" : "outdoor_seating"
+  }
+}, {
+  "id" : "osm-way-1472648740",
+  "name" : null,
+  "category" : "fountain",
+  "lat" : 16.46440108888889,
+  "lon" : 80.50701249444445,
+  "tags" : {
+    "amenity" : "fountain"
+  }
+}, {
+  "id" : "osm-way-1472648745",
+  "name" : null,
+  "category" : "parking",
+  "lat" : 16.4645758,
+  "lon" : 80.508618625,
+  "tags" : {
+    "amenity" : "parking"
+  }
+}, {
+  "id" : "osm-way-1472648746",
+  "name" : "Gate - 3",
+  "category" : "security",
+  "lat" : 16.464400724999997,
+  "lon" : 80.508623375,
+  "tags" : {
+    "building" : "yes",
+    "office" : "security",
+    "name" : "Gate - 3"
+  }
+}, {
+  "id" : "osm-way-1472648750",
+  "name" : "Event Ground",
+  "category" : "events_venue",
+  "lat" : 16.461305183333334,
+  "lon" : 80.50637156666667,
+  "tags" : {
+    "name" : "Event Ground",
+    "amenity" : "events_venue"
+  }
+}, {
+  "id" : "osm-way-1472648751",
+  "name" : null,
+  "category" : "security",
+  "lat" : 16.4599308,
+  "lon" : 80.50703565000002,
+  "tags" : {
+    "building" : "yes",
+    "office" : "security"
+  }
+} ]

@@ -1,0 +1,92 @@
+{
+  "datasetId" : "srm-neerukonda-osm-20261111",
+  "datasetName" : "SRM University-AP / Neerukonda bounded road graph",
+  "source" : "OpenStreetMap official API map endpoint",
+  "sourceUrl" : "https://api.openstreetmap.org/api/0.6/map?bbox=80.490,16.447,80.522,16.480",
+  "tagProcessingPolicy" : "The bounded OSM map response retains source tags. Java evaluates highway, access, motor_vehicle, vehicle, oneway, junction, maxspeed, name, building, height, min_height, building:levels, amenity, shop, tourism, leisure, office and landuse where present.",
+  "retrievedAt" : "2026-11-11",
+  "attribution" : "© OpenStreetMap contributors",
+  "license" : "Open Database License (ODbL)",
+  "bounds" : {
+    "west" : 80.49,
+    "south" : 16.447,
+    "east" : 80.522,
+    "north" : 16.48
+  },
+  "preprocessingTool" : "PATHFINDER X Java OSM Processor 1.0.0",
+  "rawNodeCount" : 4986,
+  "rawWayCount" : 868,
+  "rawRelationCount" : 6,
+  "nodeCount" : 318,
+  "directedEdgeCount" : 792,
+  "physicalRoadCount" : 397,
+  "buildingCount" : 609,
+  "buildingFallbackHeightCount" : 556,
+  "placeCount" : 22,
+  "landuseFeatureCount" : 57,
+  "includedRoadWayCount" : 158,
+  "excludedHighwayWayCountsByReason" : {
+    "non-drivable-or-unsupported-highway" : 25
+  },
+  "includedHighwayWayCountsByType" : {
+    "secondary" : 9,
+    "residential" : 96,
+    "service" : 8,
+    "track" : 40,
+    "unclassified" : 2,
+    "tertiary" : 3
+  },
+  "excludedHighwayWayCountsByType" : {
+    "construction" : 10,
+    "footway" : 4,
+    "pedestrian" : 1,
+    "path" : 10
+  },
+  "zeroLengthSegmentCountDropped" : 0,
+  "speedSourceCounts" : {
+    "assumed" : 792
+  },
+  "edgeDistancePolicy" : "Sum of Haversine segment lengths along the directed OSM way geometry.",
+  "weaklyConnectedComponentSizes" : [ 279, 15, 12, 6, 4, 2 ],
+  "haversineHeuristicSafe" : true,
+  "supportedCostModes" : [ "SHORTEST_DISTANCE", "ESTIMATED_FASTEST" ],
+  "mapFocus" : {
+    "source" : "Mean coordinate of imported OSM building footprint vertices",
+    "latitude" : 16.462599864318683,
+    "longitude" : 80.49952255416792
+  },
+  "closureDemoPair" : {
+    "sourceNodeId" : "osm-node-7934531176",
+    "available" : true,
+    "destinationNodeId" : "osm-node-5482599216",
+    "closedEdgeId" : "osm-way-692238234-segment-2-forward"
+  },
+  "speedPolicy" : {
+    "tagged" : "Parsed OSM maxspeed value; mph converted to km/h",
+    "assumed" : {
+      "primary_link" : 35.0,
+      "track" : 15.0,
+      "trunk" : 60.0,
+      "motorway" : 80.0,
+      "trunk_link" : 40.0,
+      "primary" : 50.0,
+      "motorway_link" : 45.0,
+      "unclassified" : 25.0,
+      "secondary" : 40.0,
+      "residential" : 25.0,
+      "service" : 15.0,
+      "tertiary" : 35.0,
+      "secondary_link" : 30.0,
+      "living_street" : 10.0,
+      "tertiary_link" : 25.0
+    },
+    "units" : "km/h; assumed values are estimates, not measured traffic"
+  },
+  "buildingHeightPolicy" : {
+    "fallback" : "Deterministic display-only height from OSM way ID in [8, 18] m",
+    "height" : "Use OSM height tag when parseable",
+    "levels" : "Otherwise building:levels × 3.2 m"
+  },
+  "knownLimitations" : [ "The project-selected bounding box is not an official campus boundary.", "OSM highway=track is included when no explicit access restriction is tagged; its surface and public access may vary.", "Road speed tags are sparse; assumed road-class speeds are estimates and never live traffic.", "POI ways are represented by a vertex-average point derived from their OSM geometry.", "Multipolygon relations in this extract describe administrative boundaries and are not rendered as campus buildings.", "Fallback building heights affect display only; they are not observed building measurements." ],
+  "graphValidationWarnings" : [ ]
+}

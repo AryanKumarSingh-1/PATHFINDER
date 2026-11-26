@@ -1,0 +1,32 @@
+{
+  "datasetId" : "srm-neerukonda-osm-20261111-visual-context",
+  "source" : "OpenStreetMap API map endpoint (sequential cached tiles merged by element type and OSM ID)",
+  "sourceUrl" : "https://api.openstreetmap.org/api/0.6/map",
+  "tileSourceUrls" : [ "https://api.openstreetmap.org/api/0.6/map?bbox=80.41498,16.37505,80.50600,16.46350", "https://api.openstreetmap.org/api/0.6/map?bbox=80.50600,16.37505,80.55151,16.41928", "https://api.openstreetmap.org/api/0.6/map?bbox=80.55151,16.37505,80.59702,16.41928", "https://api.openstreetmap.org/api/0.6/map?bbox=80.50600,16.41928,80.55151,16.46350", "https://api.openstreetmap.org/api/0.6/map?bbox=80.55151,16.41928,80.57427,16.44139", "https://api.openstreetmap.org/api/0.6/map?bbox=80.57427,16.41928,80.59702,16.44139", "https://api.openstreetmap.org/api/0.6/map?bbox=80.55151,16.44139,80.57427,16.46350", "https://api.openstreetmap.org/api/0.6/map?bbox=80.57427,16.44139,80.59702,16.46350", "https://api.openstreetmap.org/api/0.6/map?bbox=80.41498,16.46350,80.46049,16.50772", "https://api.openstreetmap.org/api/0.6/map?bbox=80.46049,16.46350,80.50600,16.50772", "https://api.openstreetmap.org/api/0.6/map?bbox=80.41498,16.50772,80.46049,16.55195", "https://api.openstreetmap.org/api/0.6/map?bbox=80.46049,16.50772,80.50600,16.55195", "https://api.openstreetmap.org/api/0.6/map?bbox=80.50600,16.46350,80.55151,16.50772", "https://api.openstreetmap.org/api/0.6/map?bbox=80.55151,16.46350,80.59702,16.50772", "https://api.openstreetmap.org/api/0.6/map?bbox=80.50600,16.50772,80.55151,16.55195", "https://api.openstreetmap.org/api/0.6/map?bbox=80.55151,16.50772,80.59702,16.55195" ],
+  "retrievalMethod" : "Sequential cached OSM API map requests cover the recorded context bounds. Oversized requests are subdivided; duplicate nodes, ways and relations are merged by element type and OSM ID.",
+  "retrievedAt" : "2026-11-11T19:13:05.542631+00:00",
+  "attribution" : "© OpenStreetMap contributors",
+  "license" : "Open Database License (ODbL)",
+  "bounds" : {
+    "west" : 80.4149784,
+    "south" : 16.3750543,
+    "east" : 80.5970216,
+    "north" : 16.5519457
+  },
+  "bufferKilometers" : 8.0,
+  "routingDatasetId" : "srm-neerukonda-osm-20261111",
+  "visualContextOnly" : true,
+  "rawNodeCount" : 288248,
+  "rawWayCount" : 62373,
+  "rawRelationCount" : 89,
+  "buildingCount" : 51332,
+  "buildingFallbackHeightCount" : 50820,
+  "roadWayCount" : 8829,
+  "laneMarkedRoadWayCount" : 0,
+  "crossingNodeCount" : 14,
+  "landuseFeatureCount" : 511,
+  "deduplication" : "Context features whose stable OSM IDs occur in the core dataset are omitted.",
+  "buildingHeightPolicy" : "OSM height, then OSM levels × 3.2 m, then deterministic display-only fallback from the stable OSM ID.",
+  "roadVisualPolicy" : "Road width styling uses OSM width or lanes tags when present, then a documented highway-class display hierarchy; it is not a measured width. Lane marking overlays are emitted only for OSM lane_markings=yes ways. Crossing points are emitted only for OSM crossing nodes and retain their marking tags.",
+  "visualDistancePolicy" : "Each visual-context feature includes display-only distance in kilometres from the nearest point on the unchanged routing-study bounds. It supports atmospheric perspective only and does not alter geometry, routing, or source tags."
+}

@@ -1,0 +1,51 @@
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/target/
+**/dist/
+**/build/
+
+# Framework and tool caches
+**/.cache/
+**/.vite/
+**/.next/
+**/.turbo/
+
+# Playwright temporary files
+**/.playwright-mcp/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE and operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Historical and duplicate generated datasets
+data/baselines/
+data/processed/visual-context/
+
+# Raw OSM source files and download cache
+data/raw/*.osm
+data/raw/osm-context-cache-8km/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Images and screenshots - keep locally, do not upload
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif

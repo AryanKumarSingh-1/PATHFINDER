@@ -1,0 +1,6 @@
+[
+  { "id": "test-a", "lat": 16.450000, "lon": 80.500000, "name": "Test A" },
+  { "id": "test-b", "lat": 16.450000, "lon": 80.501000, "name": "Test B" },
+  { "id": "test-c", "lat": 16.451000, "lon": 80.500000, "name": "Test C" },
+  { "id": "test-d", "lat": 16.451000, "lon": 80.501000, "name": "Test D" }
+]

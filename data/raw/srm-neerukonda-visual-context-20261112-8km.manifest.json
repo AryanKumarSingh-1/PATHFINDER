@@ -1,0 +1,154 @@
+{
+  "bufferKilometers": 8.0,
+  "bounds": "80.41498,16.37505,80.59702,16.55195",
+  "requests": 0,
+  "cacheHits": 16,
+  "splitTiles": 0,
+  "tiles": [
+    {
+      "bbox": "80.41498,16.37505,80.50600,16.46350",
+      "status": 200,
+      "bytes": 10415183,
+      "cache": "49218efb24257a73ae4ed9c3fa818094d3859dd6d4c798d93c1b4b4ac3c817b7.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.50600,16.37505,80.55151,16.41928",
+      "status": 200,
+      "bytes": 4514687,
+      "cache": "f077424211d2affd824b2ad4b667bcc7daaf8a18bb4342e6eb5d35a35f0ac2c6.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.55151,16.37505,80.59702,16.41928",
+      "status": 200,
+      "bytes": 4299115,
+      "cache": "5cadee143cb9be5cc3c040a181e4fb0f19f89ed434e7a53d8f0b342df53e1b22.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.50600,16.41928,80.55151,16.46350",
+      "status": 200,
+      "bytes": 4182296,
+      "cache": "6959bbdccc3dfc365cebb4c6809f828ccf2c7ec18e888ecdd8c4018bb03c475b.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.55151,16.41928,80.57427,16.44139",
+      "status": 200,
+      "bytes": 5833047,
+      "cache": "93de28a7ae18948ed59747dc9af715a279abd204c6e90cd9d985ce979105ccdd.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.57427,16.41928,80.59702,16.44139",
+      "status": 200,
+      "bytes": 4831425,
+      "cache": "3efeabd72fb892582acbed96c0f4dae62c1b8121a98295e2180267d83be41d5a.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.55151,16.44139,80.57427,16.46350",
+      "status": 200,
+      "bytes": 4178574,
+      "cache": "83a7318289a33d35d654d8db4ae82dc2e38f14473ee2a399e7d722632e9473b7.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.57427,16.44139,80.59702,16.46350",
+      "status": 200,
+      "bytes": 2300301,
+      "cache": "f6a1f75b84f8615986ffb98bce2ecfc7ef2303d1496ec2c16c7af4abaa5fe8a5.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.41498,16.46350,80.46049,16.50772",
+      "status": 200,
+      "bytes": 2432226,
+      "cache": "56dd351a37141b4ddfd614598e8dd7842c3b5c482050f43b6c9efbed8989510e.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.46049,16.46350,80.50600,16.50772",
+      "status": 200,
+      "bytes": 2817632,
+      "cache": "248a24868f1db98befe64cb6ce67daa42cd2909e1ec351c162ff86f0e2723aad.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.41498,16.50772,80.46049,16.55195",
+      "status": 200,
+      "bytes": 3911593,
+      "cache": "bbc29c97538298fc087b6832f2a88231775fb5ce685c81896615bc46be1c199b.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.46049,16.50772,80.50600,16.55195",
+      "status": 200,
+      "bytes": 5329078,
+      "cache": "3dd41ed4849a251b973b9b569a2e547d7b59b4e0a48462743f010ff894193c5d.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.50600,16.46350,80.55151,16.50772",
+      "status": 200,
+      "bytes": 1450585,
+      "cache": "47fc9123f2553c200147d58a29a19470442f723cae7f927a19a6313cc451e220.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.55151,16.46350,80.59702,16.50772",
+      "status": 200,
+      "bytes": 4768317,
+      "cache": "122cafe49010e57eec61317148ebfe385403b2bad907ad06dfe21f10737d8967.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.50600,16.50772,80.55151,16.55195",
+      "status": 200,
+      "bytes": 7090746,
+      "cache": "e6377692b548e0c1f95378ee9815d775981e738eeca7f99a11cd3aff292d32a1.osm",
+      "cacheHit": true
+    },
+    {
+      "bbox": "80.55151,16.50772,80.59702,16.55195",
+      "status": 200,
+      "bytes": 11838339,
+      "cache": "1baa82c544cdd0af094de3117c505cbb30122b3dd4b26155c3c8e9c39098bb3f.osm",
+      "cacheHit": true
+    }
+  ],
+  "failures": [],
+  "oversizedRequests": [
+    {
+      "bbox": "80.50600,16.37505,80.59702,16.46350",
+      "status": 400,
+      "body": "You requested too many nodes (limit is 50000). Either request a smaller area, or use planet.osm"
+    },
+    {
+      "bbox": "80.55151,16.41928,80.59702,16.46350",
+      "status": 400,
+      "body": "You requested too many nodes (limit is 50000). Either request a smaller area, or use planet.osm"
+    },
+    {
+      "bbox": "80.41498,16.46350,80.50600,16.55195",
+      "status": 400,
+      "body": "You requested too many nodes (limit is 50000). Either request a smaller area, or use planet.osm"
+    },
+    {
+      "bbox": "80.50600,16.46350,80.59702,16.55195",
+      "status": 400,
+      "body": "You requested too many nodes (limit is 50000). Either request a smaller area, or use planet.osm"
+    }
+  ],
+  "deduplicatedElementCounts": {
+    "node": 288248,
+    "way": 62373,
+    "relation": 89
+  },
+  "mergedRawBytes": 72531548,
+  "retrievedAt": "2026-11-11T19:13:05.542631+00:00",
+  "source": "https://api.openstreetmap.org/api/0.6/map",
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "license": "ODbL"
+}
